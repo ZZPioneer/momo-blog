@@ -22,6 +22,7 @@ import { MusicCard } from "./components/Music";
 import { ClassicHome } from "./components/ClassicHome";
 import { AboutPage } from "./components/AboutPage";
 import { LabPage } from "./components/LabPage";
+import { HeritagePage } from "./components/HeritagePage";
 import { FloatingMusic } from "./components/FloatingMusic";
 import { ModeToggle, type HomeMode } from "./components/ModeToggle";
 import { AdminBar, LoginDialog } from "./components/Auth";
@@ -122,6 +123,12 @@ export default function App() {
     const active = route.page === "lab";
     document.body.classList.toggle("lab-mode", active);
     return () => document.body.classList.remove("lab-mode");
+  }, [route.page]);
+  // 档案页自带音乐播放器与全屏作品弹层，收起全局悬浮播放器避免重叠。
+  useEffect(() => {
+    const active = route.page === "archive";
+    document.body.classList.toggle("archive-mode", active);
+    return () => document.body.classList.remove("archive-mode");
   }, [route.page]);
   const switchHomeMode = (next: HomeMode) => {
     if (next === homeMode) return;
@@ -254,7 +261,9 @@ export default function App() {
               ? `${homeMode === "bento" ? "bento-grid" : "home-classic"}${modeSwitching ? " is-switching" : ""}`
               : route.page === "about"
                 ? "page-about"
-                : `section-page section-${route.page}`
+                : route.page === "archive"
+                  ? "page-archive"
+                  : `section-page section-${route.page}`
           }
         >
           {route.page === "home" ? (
@@ -286,6 +295,8 @@ export default function App() {
             <AboutPage now={now} {...actions} />
           ) : route.page === "lab" ? (
             <LabPage />
+          ) : route.page === "archive" ? (
+            <HeritagePage />
           ) : (
             <Suspense fallback={null}>
               <ContentPage

@@ -6,6 +6,7 @@ import {
   contentSchema,
   DEFAULT_ABOUT_BODY,
   DEFAULT_LOCATION,
+  EMPTY_HERITAGE,
   type HomeContent,
 } from "../shared/model.js";
 export async function seed(
@@ -41,6 +42,7 @@ export async function seed(
     : null;
   const c: HomeContent = {
     theme: "fresh",
+    heritage: { ...EMPTY_HERITAGE },
     location: { ...DEFAULT_LOCATION },
     profile: {
       name: "Momo",

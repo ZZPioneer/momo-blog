@@ -18,6 +18,7 @@ export const pageNames = {
   photos: "相册",
   collections: "收集",
   friends: "友链",
+  archive: "档案",
   about: "关于",
   lab: "实验室",
 } as const;
