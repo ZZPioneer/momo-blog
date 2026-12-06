@@ -22,7 +22,10 @@ import { MusicCard } from "./components/Music";
 import { ClassicHome } from "./components/ClassicHome";
 import { AboutPage } from "./components/AboutPage";
 import { LabPage } from "./components/LabPage";
-import { HeritagePage } from "./components/HeritagePage";
+// 档案页：EtherealZenith 原站视觉章节（含作用域化 Tailwind 样式），按需加载。
+const ZenithChapter = lazy(() =>
+  import("./zenith").then((module) => ({ default: module.default })),
+);
 import { FloatingMusic } from "./components/FloatingMusic";
 import { ModeToggle, type HomeMode } from "./components/ModeToggle";
 import { AdminBar, LoginDialog } from "./components/Auth";
@@ -186,6 +189,15 @@ export default function App() {
         )}
       </div>
     );
+  // 档案页完全交给 EtherealZenith 原站呈现：原站有自带的顶部导航、明暗切换、
+  // 作品弹层与音乐播放器，且依赖 window 滚动，因此全屏接管而不套 momoblog 的 shell。
+  if (route.page === "archive") {
+    return (
+      <Suspense fallback={<div className="loading-page"><Cat /><h1>正在打开作品档案…</h1></div>}>
+        <ZenithChapter />
+      </Suspense>
+    );
+  }
   return (
     <>
       <a className="skip-link" href="#main">
@@ -261,9 +273,7 @@ export default function App() {
               ? `${homeMode === "bento" ? "bento-grid" : "home-classic"}${modeSwitching ? " is-switching" : ""}`
               : route.page === "about"
                 ? "page-about"
-                : route.page === "archive"
-                  ? "page-archive"
-                  : `section-page section-${route.page}`
+                : `section-page section-${route.page}`
           }
         >
           {route.page === "home" ? (
@@ -295,8 +305,6 @@ export default function App() {
             <AboutPage now={now} {...actions} />
           ) : route.page === "lab" ? (
             <LabPage />
-          ) : route.page === "archive" ? (
-            <HeritagePage />
           ) : (
             <Suspense fallback={null}>
               <ContentPage
