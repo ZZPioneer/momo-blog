@@ -62,13 +62,17 @@ async function waitForServer(timeout = 30_000) {
   throw new Error("临时演示服务未能在限定时间内启动");
 }
 
+// 静态素材（heritage/... 或已改写的 demo:...）不需要从服务端下载。
+const isStaticMedia = (id) => id.startsWith("demo:") || id.includes("/");
+
 function collectMediaIds(value, ids = new Set()) {
   if (Array.isArray(value)) {
     for (const item of value) collectMediaIds(item, ids);
   } else if (value && typeof value === "object") {
     for (const [key, item] of Object.entries(value)) {
-      if (MEDIA_KEYS.has(key) && typeof item === "string") ids.add(item);
-      else collectMediaIds(item, ids);
+      if (MEDIA_KEYS.has(key) && typeof item === "string") {
+        if (!isStaticMedia(item)) ids.add(item);
+      } else collectMediaIds(item, ids);
     }
   }
   return ids;
@@ -98,6 +102,8 @@ async function snapshot() {
   const liveDb = join(root, "data", "site.db");
   const liveUploads = join(root, "data", "uploads");
   try {
+    // DEMO_IGNORE_LIVE=1 用于模拟 CI（无本地数据库），验证种子内容是否完整。
+    if (process.env.DEMO_IGNORE_LIVE === "1") throw new Error("已按 DEMO_IGNORE_LIVE 跳过本地数据");
     await cp(liveDb, join(tempData, "site.db"));
     await cp(liveUploads, join(tempData, "uploads"), { recursive: true });
     // 站点的 site.db 可能还有 WAL 未落盘内容，直接读出 site_content 再写入临时库，

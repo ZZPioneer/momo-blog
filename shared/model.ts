@@ -337,6 +337,9 @@ export const setDemoMediaBase = (base: string) => {
 export const mediaUrl = (id: string | null | undefined, thumb = false) => {
   if (!id) return "";
   if (id.startsWith("demo:")) return demoMediaBase + id.slice(5);
+  // 随构建分发的静态素材（如迁移进仓库的 heritage 音频/封面）直接按路径拼接，
+  // 避免在静态站上走不存在的 /api/media 接口。
+  if (id.startsWith("heritage/")) return demoMediaBase + id;
   return `/api/media/${encodeURIComponent(id)}${thumb ? "?size=thumb" : ""}`;
 };
 export function referencedMedia(

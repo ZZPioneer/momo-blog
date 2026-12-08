@@ -5,9 +5,9 @@ coverage/
 *.tsbuildinfo
 
 # Local content, uploads, accounts, sessions, secrets and database backups
-data/
-uploads/
-backups/
+/data/
+/uploads/
+/backups/
 *.db
 *.db-*
 *.sqlite

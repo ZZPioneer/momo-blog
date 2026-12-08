@@ -1,0 +1,1238 @@
+{
+  "_comment": "由 scripts/export-archive-seed.mjs 生成，内容来自 EtherealZenith 迁移结果；请勿手工编辑。",
+  "generatedAt": "2026-12-08T08:32:41.073Z",
+  "heritage": {
+    "enabled": true,
+    "importedAt": "2026-12-05T16:21:10.213Z",
+    "sourceProject": "EtherealZenith (github.com/ZZPioneer/EtherealZenith)",
+    "hero": {
+      "intro": {
+        "zh": "静默予世界，炽热予偏爱.",
+        "en": "Your personal catchphrase or introduction goes here."
+      },
+      "selectedWorks": {
+        "zh": "精选作品",
+        "en": "Selected Works"
+      },
+      "years": {
+        "zh": "[ 2021 — 2026 ]",
+        "en": "[ 20XX — 20XX ]"
+      },
+      "pageTitle": {
+        "zh": "作品",
+        "en": "Portfolio"
+      },
+      "pageDescription": {
+        "zh": "精选影像创作、视觉设计和应用开发作品。",
+        "en": "A selection of works spanning Videography, Visual Design, and Application Development."
+      },
+      "items": [
+        {
+          "text": "摄影摄像",
+          "annotation": "(作品积累较多)",
+          "category": "Videography"
+        },
+        {
+          "text": "平面交互",
+          "annotation": "(当前主攻，兴趣所在)",
+          "category": "Graphics & UI"
+        },
+        {
+          "text": "应用开发",
+          "annotation": "(vibe builder)",
+          "category": "Development"
+        },
+        {
+          "text": "炒粉炒饭",
+          "annotation": "(还在学)",
+          "category": null
+        }
+      ]
+    },
+    "contacts": [
+      {
+        "label": "BASE",
+        "value": "杭州, 中国",
+        "url": ""
+      },
+      {
+        "label": "邮箱",
+        "value": "zzeesep_10@163.com",
+        "url": "mailto:zzeesep_10@163.com"
+      },
+      {
+        "label": "WeChat",
+        "value": "BrightLight10",
+        "url": ""
+      },
+      {
+        "label": "GitHub",
+        "value": "EtherealZenith",
+        "url": "https://github.com/EtherealZenith"
+      },
+      {
+        "label": "小红书",
+        "value": "三好黄桃罐头",
+        "url": ""
+      },
+      {
+        "label": "Bilibili",
+        "value": "三好黄桃罐头",
+        "url": ""
+      }
+    ],
+    "navigationLabels": {
+      "0": "主页",
+      "1": "作品",
+      "2": "文章",
+      "3": "教育",
+      "4": "联系"
+    },
+    "articleLabels": {
+      "All": {
+        "zh": "全部",
+        "en": "All"
+      },
+      "DiT": {
+        "zh": "DiT | 数媒与课程",
+        "en": "DiT | DMT & Courses"
+      },
+      "LUNA": {
+        "zh": "LUNA | 影像相关",
+        "en": "LUNA | Visual Arts"
+      },
+      "瞎叨be叨": {
+        "zh": "瞎叨be叨 | 杂记",
+        "en": "Random Thoughts"
+      },
+      "After8": {
+        "zh": "After8 | 聊艺术",
+        "en": "After8 | Art Talk"
+      },
+      "山海疗养院": {
+        "zh": "山海疗养院 | 游记",
+        "en": "Serenity Vista | Travel"
+      }
+    },
+    "categoryLabels": {
+      "All": {
+        "zh": "全部",
+        "en": "All"
+      },
+      "Videography": {
+        "zh": "动态影像",
+        "en": "Videography"
+      },
+      "Graphics & UI": {
+        "zh": "平面交互",
+        "en": "Graphics & UI"
+      },
+      "Photography": {
+        "zh": "静态摄影",
+        "en": "Photography"
+      },
+      "Development": {
+        "zh": "应用开发",
+        "en": "Development"
+      }
+    },
+    "works": [
+      {
+        "id": "d1",
+        "category": "Graphics & UI",
+        "image": "heritage/works/52371cb3e2a7bfe4.jpg",
+        "sourceImage": "https://www.figma.com/file/cRFVFLypB290MP6ImMgiPd/thumbnail?ver=thumbnails/86fca228-9e5a-4b50-bc1e-8bb31f33edb9",
+        "gallery": [
+          "heritage/works/568c5a7cfb58164a.jpg",
+          "heritage/works/f9e61700e613923a.jpg",
+          "heritage/works/bc6d69e9b6570903.jpg"
+        ],
+        "sourceGallery": [
+          "https://picsum.photos/800/600?random=11",
+          "https://picsum.photos/800/600?random=12",
+          "https://picsum.photos/800/600?random=13"
+        ],
+        "figmaUrl": "https://www.figma.com/design/cRFVFLypB290MP6ImMgiPd/%E5%A4%A7%E5%B9%BF%E8%B5%9B-%7C-%E5%8D%B3%E6%97%B6%E8%AE%BE%E8%AE%A1-%E5%BE%81%E8%BE%B0%C2%B7HMI%E6%99%BA%E8%83%BD%E5%BA%A7%E8%88%B1%E8%AE%BE%E8%AE%A1?node-id=55-2&t=7dPgyLMJDD32pFp4-1",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "视觉设计系统 | 征辰 HMI 设计",
+          "en": "HMI | Pilgrimage HMI System"
+        },
+        "subtitle": {
+          "zh": "UI/UX 设计",
+          "en": "UI/UX Design"
+        },
+        "description": {
+          "zh": "新能源汽车的人机交互界面设计。采用玻璃拟态和柔和渐变的“视觉减重”系统。",
+          "en": "HMI design for New Energy Vehicles (NEV). A \"Visual Weight Reduction\" system featuring glassmorphism and soft gradients."
+        },
+        "role": {
+          "zh": "UI 设计师",
+          "en": "UI Designer"
+        },
+        "tags": [
+          "汽车",
+          "HMI",
+          "Figma"
+        ],
+        "concept": {
+          "zh": "参考了很多车载HMI的设计，我决定设计一款“视觉减重”的系统：信息更加明确，配色更清新，提升驾驶者的舒适感。我参考了很多风格，比如扁平化。但我认为，在汽车这种强调即时与准确反馈的环境，交互系统视觉上需要一个强反馈感的设计。于是毛玻璃与轻拟物化成为了我的最终选择。",
+          "en": "I designed a 'Visual Weight Reduction' system: clearer information, fresher colors, improving driver comfort. I believed that in a car environment emphasizing immediate feedback, the interface needed strong visual feedback. Thus, glassmorphism and light skeuomorphism became my choice."
+        },
+        "roleDetail": {
+          "zh": "独立完成从中控大屏到仪表盘的整套UI绘制与交互逻辑设计。",
+          "en": "Independently completed the entire UI drawing and interaction logic from the central screen to the dashboard."
+        },
+        "awards": [
+          "课程设计优秀作品"
+        ]
+      },
+      {
+        "id": "d2",
+        "category": "Graphics & UI",
+        "image": "heritage/works/9bfa9384d428542c.jpg",
+        "sourceImage": "https://www.figma.com/file/NDxB7Lh3WxAbSuCTJj2DU1/thumbnail?ver=thumbnails/ab422914-1f7c-4e2c-84d9-da1cbd5a49c5",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "https://www.figma.com/design/NDxB7Lh3WxAbSuCTJj2DU1/MY-BRAND-%7C-%E5%85%AC%E4%BC%97%E5%8F%B7%E7%89%A9%E6%96%99%E8%AE%BE%E8%AE%A1%EF%BC%9A%E5%B1%B1%E6%B5%B7%E7%96%97%E5%85%BB%E9%99%A2?node-id=0-1&t=WQZ4agZJUDV7xMFW-1",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "视觉设计系统 | 山海疗养院",
+          "en": "Serenity Vista"
+        },
+        "subtitle": {
+          "zh": "品牌 & VI",
+          "en": "Branding & VI"
+        },
+        "description": {
+          "zh": "本人公众号旅游类频道的视觉识别系统。",
+          "en": "VI | Visual identity system for my personal travel channel."
+        },
+        "role": {
+          "zh": "品牌设计师",
+          "en": "Brand Designer"
+        },
+        "tags": [
+          "品牌",
+          "VI",
+          "旅游"
+        ],
+        "concept": {
+          "zh": "我自己旅游时，不断地思考：什么才是最能代表旅游的视觉元素？是山川湖海，还是熙攘人群？我发现，路标是人们感知环境地理的重要元素。通过参考不同地区的路标设计，我设计了一套为旅游频道打造的视觉方案。",
+          "en": "I constantly thought: what visual element best represents tourism? I found that road signs are key for people to perceive their environment. Referencing road sign designs from different regions, I designed a visual scheme tailored for a tourism channel."
+        },
+        "roleDetail": {
+          "zh": "负责Logo设计、辅助图形开发以及导视系统的应用延展。",
+          "en": "Logo design, auxiliary graphic development, and wayfinding system application."
+        },
+        "awards": [
+          "无"
+        ]
+      },
+      {
+        "id": "d3",
+        "category": "Graphics & UI",
+        "image": "heritage/works/56a3b19c91a4f07d.jpg",
+        "sourceImage": "https://www.figma.com/file/z3UFyuPdEXd6hjG9CN1Ax2/thumbnail?ver=thumbnails/21d64c42-da89-494b-82f1-f64107525fd6",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "https://www.figma.com/design/z3UFyuPdEXd6hjG9CN1Ax2/%E5%B9%B3%E9%9D%A2-%7C-%E6%9C%88%E5%85%89%E7%96%97%E5%85%BB%E9%99%A2?node-id=0-1&t=BQlZwjpSjHFDooFz-1",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "信息图表 | 月光疗养院",
+          "en": "Infographic | Moonlight Nursing"
+        },
+        "subtitle": {
+          "zh": "信息可视化",
+          "en": "Information Visualization"
+        },
+        "description": {
+          "zh": "关于青年睡眠不足（“熬夜”）的信息图表。2.5D 插画风格。",
+          "en": "Infographic regarding youth sleep deprivation (\"Staying up late\"). 2.5D illustration style."
+        },
+        "role": {
+          "zh": "视觉设计师",
+          "en": "Visual Designer"
+        },
+        "tags": [
+          "信息图表",
+          "2.5D",
+          "数据"
+        ],
+        "concept": {
+          "zh": "起初我想采取扁平化的设计，但信息可视化如果都是扁平化，视觉表现跟数据便会风格重复，从而观众视觉疲劳。于是最后我采取了2.5D + 描边的方案，给作品增加了深度。使用低饱和互补色，红色作为强调色。",
+          "en": "Initially, I considered a flat design, but if data viz is too flat, it conflicts with the data itself visually. To avoid visual fatigue, I adopted a 2.5D + outline scheme to add depth, using low-saturation complementary colors with red as an accent."
+        },
+        "roleDetail": {
+          "zh": "数据收集、文案梳理、插画绘制及排版。",
+          "en": "Data collection, copywriting, illustration, and layout."
+        },
+        "awards": [
+          "中南赛区三等奖"
+        ]
+      },
+      {
+        "id": "d4",
+        "category": "Graphics & UI",
+        "image": "heritage/works/9b3e8c4c1a6d5970.jpg",
+        "sourceImage": "https://www.figma.com/file/M9L3zEuJBRhj41JuXrOEO5/thumbnail",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "https://www.figma.com/design/M9L3zEuJBRhj41JuXrOEO5/%E8%AE%A1%E8%AE%BE-%7C-%E6%95%B0%E5%AD%97%E7%9F%AD%E7%89%87?node-id=0-1&t=GjOH16Ga485SW7OC-1",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "视觉设计系统 | 圆方之比",
+          "en": "Circle & Square System"
+        },
+        "subtitle": {
+          "zh": "视觉设计系统",
+          "en": "Visual Design System"
+        },
+        "description": {
+          "zh": "《圆方之比，天地之合》的完整视觉设计系统，包括视频内元素设计、后续相关PPT。",
+          "en": "The complete visual design system for 《圆方之比，天地之合》, including in-video element design and subsequent related PPT materials."
+        },
+        "role": {
+          "zh": "视觉设计师",
+          "en": "Visual Designer"
+        },
+        "tags": [
+          "品牌",
+          "视频视觉",
+          "Figma"
+        ],
+        "concept": {
+          "zh": "仿古牛皮纸设计，新中式设计风格。",
+          "en": "Antique kraft paper design, new Chinese-style design."
+        },
+        "roleDetail": {
+          "zh": "视觉概念定义、图形系统开发及延展设计。",
+          "en": "Visual concept definition, graphic system development, and extension design."
+        },
+        "awards": [
+          "无"
+        ]
+      },
+      {
+        "id": "d5",
+        "category": "Graphics & UI",
+        "image": "heritage/works/073dd386c9e2d343.jpg",
+        "sourceImage": "https://www.figma.com/file/hslZfU850zu8tJ6P1Y6fbC/thumbnail",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "https://www.figma.com/design/hslZfU850zu8tJ6P1Y6fbC/%E6%AF%95%E8%AE%BE-%7C-%E8%AE%A1%E9%87%8F%E7%94%B5%E5%BD%B1%E5%AD%A6%E5%8F%AF%E8%A7%86%E5%8C%96?node-id=0-1&t=BT0hFhRYsmFehU60-1",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "本科毕设 | 基于计量电影学的影片信息图表设计",
+          "en": "Infographic Design for Movie Information | Undergraduate Thesis"
+        },
+        "subtitle": {
+          "zh": "视觉设计系统",
+          "en": "Visual Design System"
+        },
+        "description": {
+          "zh": "基于计量电影学（Cinemetrics）的信息图表设计项目，主要是对电影进行内容上的数据分析可视化。",
+          "en": "The infographic design project based on Cinemetrics, which mainly focuses on the content analysis and visualization of movies."
+        },
+        "role": {
+          "zh": "全包",
+          "en": "ALL"
+        },
+        "tags": [
+          "信息图表",
+          "视计量电影学",
+          "Figma"
+        ],
+        "concept": {
+          "zh": "模拟荧幕的暗调设计风格以及霓虹高饱和提示色设计。",
+          "en": "Antique kraft paper design, new Chinese-style design."
+        },
+        "roleDetail": {
+          "zh": "啥都干啊，这可是我的毕设。",
+          "en": "Cover everything."
+        },
+        "awards": [
+          "无"
+        ]
+      },
+      {
+        "id": "dev1",
+        "category": "Development",
+        "image": "",
+        "sourceImage": "",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "https://wechat-msganalysis-krgkfhfdcxwmtwst4jc4bw.streamlit.app/",
+        "githubUrl": "https://github.com/EtherealZenith/WeChat-MsgAnalysis",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "message-circle",
+        "title": {
+          "zh": "微信聊天记录数据分析",
+          "en": "WeChat Msg Analysis"
+        },
+        "subtitle": {
+          "zh": "Python / Streamlit",
+          "en": "Python / Streamlit"
+        },
+        "description": {
+          "zh": "对json格式的聊天记录进行完整的分析，包含时段、内容和互动模式。",
+          "en": "Comprehensive analysis of JSON chat records, including time slots, content, and interaction patterns."
+        },
+        "role": {
+          "zh": "全栈开发",
+          "en": "Full Stack Developer"
+        },
+        "tags": [
+          "Python",
+          "Streamlit",
+          "数据分析"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "独立完成后端数据处理逻辑与前端可视化界面开发。",
+          "en": "Independently completed backend data processing logic and frontend visualization interface development."
+        },
+        "awards": []
+      },
+      {
+        "id": "dev2",
+        "category": "Development",
+        "image": "",
+        "sourceImage": "",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "https://EtherealZenith.github.io/LUNA-Badge/",
+        "githubUrl": "https://github.com/EtherealZenith/LUNA-Badge",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "id-card",
+        "title": {
+          "zh": "工牌生成器",
+          "en": "LUNA-Badge Generator"
+        },
+        "subtitle": {
+          "zh": "React / Tailwind",
+          "en": "React / Tailwind"
+        },
+        "description": {
+          "zh": "具有设计感的自定义工牌生成应用。",
+          "en": "A designer badge generator application with custom styles."
+        },
+        "role": {
+          "zh": "vibe builder",
+          "en": "vibe builder"
+        },
+        "tags": [
+          "React",
+          "Tailwind CSS"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "You`re absolutely RIGHT!",
+          "en": "You`re absolutely RIGHT!"
+        },
+        "awards": []
+      },
+      {
+        "id": "dev3",
+        "category": "Development",
+        "image": "",
+        "sourceImage": "",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "https://EtherealZenith.github.io/Md2Design/",
+        "githubUrl": "https://github.com/EtherealZenith/Md2Design",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "file-text",
+        "title": {
+          "zh": "Md2Design",
+          "en": "Md2Design"
+        },
+        "subtitle": {
+          "zh": "React 19 / Tailwind v4",
+          "en": "React 19 / Tailwind v4"
+        },
+        "description": {
+          "zh": "将 Markdown 内容快速转换为适合社媒宣发的美观卡片。支持自动分页、浮动图层、自定义字体与样式，以及一键导出 PNG/JPG。",
+          "en": "Quickly turn plain Markdown into beautifully styled cards for social media promotion. Supports auto pagination, floating layers, custom fonts, and one-click export."
+        },
+        "role": {
+          "zh": "vibe builder",
+          "en": "vibe builder"
+        },
+        "tags": [
+          "React 19",
+          "Tailwind v4",
+          "Framer Motion",
+          "Zustand",
+          "工具"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "基于 Gemini 3 Pro 与 Trae IDE 开发。",
+          "en": "Developed with Gemini 3 Pro & Trae IDE."
+        },
+        "awards": []
+      },
+      {
+        "id": "dev4",
+        "category": "Development",
+        "image": "",
+        "sourceImage": "",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "https://EtherealZenith.github.io/CineViz/",
+        "githubUrl": "https://github.com/EtherealZenith/CineViz",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "film",
+        "title": {
+          "zh": "CineViz",
+          "en": "CineViz"
+        },
+        "subtitle": {
+          "zh": "React / Tailwind",
+          "en": "React / Tailwind"
+        },
+        "description": {
+          "zh": "基于计量电影学的视频节奏与视觉分析工具。",
+          "en": "A video rhythm and visual analysis tool based on movie theory."
+        },
+        "role": {
+          "zh": "vibe builder",
+          "en": "vibe builder"
+        },
+        "tags": [
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "请理解我的意思，再生成一次，不要修改前面的代码",
+          "en": "Please understand my meaning, and generate it again. Do not modify the code before."
+        },
+        "awards": []
+      },
+      {
+        "id": "sample-1",
+        "category": "Category Name",
+        "image": "heritage/works/29dba35459eb27ba.jpg",
+        "sourceImage": "https://via.placeholder.com/1920x1080?text=Project+Cover",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "示例项目标题",
+          "en": "Example Project Title"
+        },
+        "subtitle": {
+          "zh": "示例副标题",
+          "en": "Example Subtitle"
+        },
+        "description": {
+          "zh": "项目描述占位符。",
+          "en": "Project description placeholder."
+        },
+        "role": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "tags": [
+          "标签1",
+          "标签2"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "",
+          "en": ""
+        },
+        "awards": []
+      },
+      {
+        "id": "sample-1",
+        "category": "Category Name",
+        "image": "heritage/works/29dba35459eb27ba.jpg",
+        "sourceImage": "https://via.placeholder.com/1920x1080?text=Project+Cover",
+        "gallery": [],
+        "sourceGallery": [],
+        "figmaUrl": "",
+        "websiteUrl": "",
+        "githubUrl": "",
+        "videoUrl": "",
+        "bilibiliId": "",
+        "externalLink": "",
+        "icon": "",
+        "title": {
+          "zh": "示例项目标题",
+          "en": "Example Project Title"
+        },
+        "subtitle": {
+          "zh": "示例副标题",
+          "en": "Example Subtitle"
+        },
+        "description": {
+          "zh": "项目描述占位符。",
+          "en": "Project description placeholder."
+        },
+        "role": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "tags": [
+          "标签1",
+          "标签2"
+        ],
+        "concept": {
+          "zh": "",
+          "en": ""
+        },
+        "roleDetail": {
+          "zh": "",
+          "en": ""
+        },
+        "awards": []
+      }
+    ],
+    "articles": [
+      {
+        "id": "t1",
+        "category": "瞎叨be叨",
+        "link": "https://github.com/yourname",
+        "coverImage": "heritage/articles/a95f795fad1534d6.jpg",
+        "sourceCover": "https://via.placeholder.com/800x450?text=Article+Cover",
+        "date": "2024-01-01",
+        "title": {
+          "zh": "示例文章标题",
+          "en": "Example Article Title"
+        }
+      }
+    ],
+    "experiences": [
+      {
+        "id": "1",
+        "year": "2024 - Present",
+        "type": "education",
+        "title": {
+          "zh": "学士 / 计算机科学与技术",
+          "en": "Bachelor / Computer Science and Technology"
+        },
+        "institution": {
+          "zh": "温州商学院 信息工程学院",
+          "en": "School of Information Engineering, Wenzhou Business College"
+        },
+        "description": {
+          "zh": "学习了计算机科学和软件工程基础课程，包括数据结构、算法、数据库、操作系统等。学习了python、java、c++等编程语言。web前端开发，vue、springboot框架。",
+          "en": "Studied fundamental courses in computer science and software engineering, including Data Structures, Algorithms, Databases, and Operating Systems. Learned programming languages such as Python, Java, and C++. Skilled in Web front-end development using Vue and Spring Boot frameworks."
+        }
+      },
+      {
+        "id": "2",
+        "year": "2021 - 2024",
+        "type": "education",
+        "title": {
+          "zh": "大专 / 工业互联网应用",
+          "en": "Associate Degree / Industrial Internet Applications"
+        },
+        "institution": {
+          "zh": "杭州科技职业技术学院 物联网学院",
+          "en": "School of Internet of Things, Hangzhou Polytechnic"
+        },
+        "description": {
+          "zh": "学习了简单的高等数学，包括线性代数、微积分等。学习了python和Linux等编程语言。web前端开发，电气控制与PLC编程、生产线数字化设计与仿真（NXMCD）。",
+          "en": "Studied basic higher mathematics, including Linear Algebra and Calculus. Learned programming languages such as Python and Linux. Skilled in Web front-end development, Electrical Control and PLC Programming, and Digital Production Line Design and Simulation (NX MCD)."
+        }
+      }
+    ],
+    "honors": {
+      "zh": {
+        "scholarships": [
+          "2022年省政府奖学金",
+          "2022年校一等奖学金",
+          "2023年省政府奖学金",
+          "2023年校二等奖学金",
+          "2025年国家励志奖学金",
+          "2025年校一等奖学金"
+        ],
+        "titles": [
+          "2022年校三好学生",
+          "2024年省优秀毕业生",
+          "2024年校行知学子",
+          "2025年学院优秀共产党员",
+          "2025年校三好学生"
+        ],
+        "competitions": [
+          {
+            "level": "国家级",
+            "awards": [
+              "二等奖 | 2022年获第16届西门子杯全国智能挑战赛初赛"
+            ]
+          },
+          {
+            "level": "省级",
+            "awards": [
+              "二等奖 | 2023年全国大学生数学建模竞赛"
+            ]
+          },
+          {
+            "level": "省级",
+            "awards": [
+              "铜奖 | 2023年获浙江省第十八届挑战杯"
+            ]
+          },
+          {
+            "level": "国家级",
+            "awards": [
+              "一等奖 | 2023年MathorCup高校数学建模挑战赛"
+            ]
+          },
+          {
+            "level": "校级",
+            "awards": [
+              "一等奖 | 2023年获第十八届“挑战杯”大学生课外学术科技作品竞赛"
+            ]
+          }
+        ]
+      },
+      "en": {
+        "scholarships": [
+          "2022 Provincial Government Scholarship",
+          "2022 First-Class School Scholarship",
+          "2023 Provincial Government Scholarship",
+          "2023 Second-Class School Scholarship",
+          "2025 National Encouragement Scholarship",
+          "2025 First-Class School Scholarship"
+        ],
+        "titles": [
+          "2022 Outstanding Student (School Level)",
+          "2024 Provincial Outstanding Graduate",
+          "2024 'Xingzhi' Student (School Level)",
+          "2025 Outstanding CPC Member of the College",
+          "2025 Outstanding Student (School Level)"
+        ],
+        "competitions": [
+          {
+            "level": "National",
+            "awards": [
+              "2nd Prize | 16th Siemens Cup National Intelligent Manufacturing Challenge (Preliminary)"
+            ]
+          },
+          {
+            "level": "Provincial",
+            "awards": [
+              "2nd Prize | 2023 National Mathematical Modeling Contest for College Students"
+            ]
+          },
+          {
+            "level": "Provincial",
+            "awards": [
+              "Bronze Award | 18th 'Challenge Cup' of Zhejiang Province"
+            ]
+          },
+          {
+            "level": "National",
+            "awards": [
+              "1st Prize | 2023 MathorCup Mathematical Modeling Challenge for College Students"
+            ]
+          },
+          {
+            "level": "School",
+            "awards": [
+              "1st Prize | 18th 'Challenge Cup' Extracurricular Academic and Scientific Works Competition"
+            ]
+          }
+        ]
+      }
+    },
+    "photos": [
+      {
+        "id": "p1",
+        "title": "摄影集 p1",
+        "cover": "heritage/photos/01134c42a91aab87.jpg",
+        "photos": [
+          {
+            "image": "heritage/photos/01134c42a91aab87.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRqulRYy4XYt210iaN4wRicELqA79ywY3mmgyictP5C5NAJb5B9VhavibtMg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=1",
+            "index": 0
+          },
+          {
+            "image": "heritage/photos/f3f14da663f42f51.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRm9VgenUia3hNZn1zVyJXRa01wN9TNpLrjYKqMicfVtqsKZzDibSFAIhHw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=2",
+            "index": 1
+          },
+          {
+            "image": "heritage/photos/4defa561ed694f58.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRic4LkEVibcTD2G3IRttgN2KbSzvys8SJtxF9tE0uvWAcCJpK8ALibibTRg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=3",
+            "index": 2
+          },
+          {
+            "image": "heritage/photos/7d0389e8ce7332db.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRTPMPPVUd2UB9mOFajUubGKP54oicmK6yPmWNOibJicwJqp3QOm5dtmXtw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=4",
+            "index": 3
+          },
+          {
+            "image": "heritage/photos/20bfa0acf82a668e.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRVVYAaC0icgZdgsl3ic1SuDqQdyXzXSGBwlwdB0IYYNqrmKfW9Nx2ADHg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5",
+            "index": 4
+          },
+          {
+            "image": "heritage/photos/cc672e6dd69382db.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRIKL9BIL6rECY76faHHZHlGibzvVzy59s15aTcoAkRB9Kp6ibUQo4ZkCA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6",
+            "index": 5
+          },
+          {
+            "image": "heritage/photos/b6bdafb7f7ff4829.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRVBFHM1VpmDdpl8Y4JIpkJBj40E9lldYeTUYPt7KF55hoNEkeZBuGyQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=7",
+            "index": 6
+          },
+          {
+            "image": "heritage/photos/f9d9ef1bacd83540.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR0vofNljvshDsoCv21ibK3QLKqDBkqYHSO99icNBRAKwvVYThpHia336hg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=8",
+            "index": 7
+          },
+          {
+            "image": "heritage/photos/8b0ba4781037aaa2.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRKGtarYF0Pfygz3EBWpRUicvWYz17hSSicqZUbiaYpefIMEATGw1dFr3ag/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=9",
+            "index": 8
+          },
+          {
+            "image": "heritage/photos/a1c5b28786c70e32.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRgyCd2AvicJ1pSPOzicMxYVj6eNdyntaICe6xMzRibAbO0MXIfhu0mpQlg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=10",
+            "index": 9
+          },
+          {
+            "image": "heritage/photos/03e1febc9650b2b0.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR2ML0Fz43fd12Hyw0N6w3LD7HObqGHaxOMOibwpzsGicM5Wia7JxLe0zQw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=11",
+            "index": 10
+          },
+          {
+            "image": "heritage/photos/0dc82a36a5df5b16.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR93CqEhFDCHe7t8SOssVLicNWrmHQVKf6ELxS72dd6P8QOw4B0Rm1dLA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=12",
+            "index": 11
+          },
+          {
+            "image": "heritage/photos/6828c899431a9532.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRCNKVic4O9rzzF8Uc681iaIZGjF2oWRY7uJTxP63qkjfQrTH3q2F0q4iaQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=13",
+            "index": 12
+          },
+          {
+            "image": "heritage/photos/8c04dd384dcd8590.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR62t9kQyaIhpkmvsQQic3PZViakyrYwlF7Kk9bmib3F1lcf9Kd5yepVoFQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=14",
+            "index": 13
+          },
+          {
+            "image": "heritage/photos/d1541c3fc66a2a37.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRCiaTU0NJjH6WbKyEHymqTHj7K6I0mrIg8dHic11Ll5jqJzODHtgpnOZw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=15",
+            "index": 14
+          },
+          {
+            "image": "heritage/photos/e4b175c9f49ac43e.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRtyH3JCJHfxLYwvTb4NuXhkk0P1aia7GpknyC7mS7g062rqoeRQqowpg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=16",
+            "index": 15
+          },
+          {
+            "image": "heritage/photos/3714a2c41e55b189.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRdfgCA4Ofg5ZvprfNQCYYtZfIJ3FsGLibDHglh0lEyEbk02ZwQg81QrQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=17",
+            "index": 16
+          },
+          {
+            "image": "heritage/photos/49725d8a14b460e4.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRjUaic5MToBRf3XgmWR2uE5xpmt1qHdShcGIuSBBRYfG25Va3DvYyTJQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=18",
+            "index": 17
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "摄影集 p2",
+        "cover": "heritage/photos/3eb24b19cf0a7b17.jpg",
+        "photos": [
+          {
+            "image": "heritage/photos/3eb24b19cf0a7b17.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRgvdQJgKabZhibUocGw2GDWajE7wxSgibibdNsycDWy53Abgqx5s7Q0lww/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=19",
+            "index": 0
+          },
+          {
+            "image": "heritage/photos/f2d561e23b680dab.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRWyY5icibb2xuJibehKEaia96kyGicwPiaen6ibe8Q4VOfvrN4ZG2Rzxy3v2pw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=20",
+            "index": 1
+          },
+          {
+            "image": "heritage/photos/69e656425d3ba513.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR717POIKnr09E7r6XNlsmaVImVCGBjrOPiaUjMDcML7HbnmUNgicYw5dA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=21",
+            "index": 2
+          },
+          {
+            "image": "heritage/photos/f699cbd69130ce15.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRgzRk2jibfroqUsBz4q9OiazfZkKBcPI14wdRlkmibWKujL6g8Z8BxrOuQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=22",
+            "index": 3
+          },
+          {
+            "image": "heritage/photos/c030c2dad79ad774.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRV6qCz5kMUk3VRyLSvv1PGLIHdv0kCMH8ciby4Zo4I4iaiazvz2Kh5onOA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=23",
+            "index": 4
+          },
+          {
+            "image": "heritage/photos/bbd7ec46e708cd2f.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRuibGVYcZsy1whregXGNuvs9dVXeKVf58e2osY9H2qPRJsZbwxKEliclA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=24",
+            "index": 5
+          },
+          {
+            "image": "heritage/photos/ed2310159d15baa6.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRnI9PNzx3TpStVhHDfGhe7QMBic4sdPxJLDWUDeYlLAVWbRiby1xVg6rg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=25",
+            "index": 6
+          },
+          {
+            "image": "heritage/photos/1aaa05a9d98ab355.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRecVjIw0N8M5YqRIFKq6sc2aDAExoibgpkjFhTSpXsavWUmOs9onP0jw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=26",
+            "index": 7
+          },
+          {
+            "image": "heritage/photos/4ffd5ba8144bff02.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRLcMyzyxswmeCqgEZeQeLYV2AtSEpM7Ybu1a3fCRsRmt2s6hxib65MicQ/640?wx_fmt=jpeg&from=appmsg#imgIndex=27",
+            "index": 8
+          },
+          {
+            "image": "heritage/photos/6844966f4c964e91.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRgxH6sKfwQ6yOm7RSqR0DwyDSwWYXOyhJlIPIW296EbZj6C1OV3AuCw/640?wx_fmt=jpeg&from=appmsg#imgIndex=28",
+            "index": 9
+          },
+          {
+            "image": "heritage/photos/6d672169dbd9b90b.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRgvoibN58HySuAicicTRyFB7tWnW65kSV6BemOU9NYo6B681QkuNC4Mib7A/640?wx_fmt=jpeg&from=appmsg#imgIndex=29",
+            "index": 10
+          },
+          {
+            "image": "heritage/photos/74713b5f4ed3fb3c.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRhy7bIfFgVI2jxaKyInZezfEDZaUyXFrw1yCOuDTibicgJkxa79uI4EzQ/640?wx_fmt=jpeg&from=appmsg#imgIndex=30",
+            "index": 11
+          },
+          {
+            "image": "heritage/photos/1cb85c9327b080a8.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRRj4juWHVia1ibSoYCEhpmMX9M6m9j6gwNouM1uDRHrmoLIwL0ic0hyVicA/640?wx_fmt=jpeg&from=appmsg#imgIndex=31",
+            "index": 12
+          },
+          {
+            "image": "heritage/photos/ff88aa7e6b37df8d.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR2QEib3icOgZgJ2ibSZ4CheIWOgvvibRJry3Vj2tC7LX6Edd6OyicFfWWib2g/640?wx_fmt=jpeg&from=appmsg#imgIndex=32",
+            "index": 13
+          },
+          {
+            "image": "heritage/photos/98b9ebf1cc1c094b.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRibcscBJ21KOHaeDicBYGzXoXiaa1ytyduAvwcaBCM36ibZQgt3U94Jahew/640?wx_fmt=jpeg&from=appmsg#imgIndex=33",
+            "index": 14
+          },
+          {
+            "image": "heritage/photos/b6839de64761cee0.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRHxyraUBBTxZBjoB8FOQmsQb19kuLyHN8WprZQTldss5UcjKmvZYIqQ/640?wx_fmt=jpeg&from=appmsg#imgIndex=34",
+            "index": 15
+          },
+          {
+            "image": "heritage/photos/8da313230fb8e8cc.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR13Y1f02tBzFKKaiaMhFE50e1DthTRt3iaQMBh9nTS3TSU5CJ9iciaFeL7w/640?wx_fmt=jpeg&from=appmsg#imgIndex=35",
+            "index": 16
+          },
+          {
+            "image": "heritage/photos/41a0b0077b618ba1.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR8KQo7oOzFLfXJM099Qe9aCPZIrKWz5vYcy3djfkdFDavEJDwZZOOcg/640?wx_fmt=jpeg&from=appmsg#imgIndex=36",
+            "index": 17
+          },
+          {
+            "image": "heritage/photos/04a2cc3b2fdeefe3.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRcnbw6AdBMu1QHAdcibpxTfz5MhDESboc1Ny5NvXC90KTstEW33jDXTw/640?wx_fmt=jpeg&from=appmsg#imgIndex=37",
+            "index": 18
+          },
+          {
+            "image": "heritage/photos/6e0676248dc17dcb.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRpZMM17TBvtwp0M44Udp7nwGghtCibgmGovfaI91T7pLl7fLj0hUd20Q/640?wx_fmt=jpeg&from=appmsg#imgIndex=38",
+            "index": 19
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "摄影集 p3",
+        "cover": "heritage/photos/58573bf3c67073df.jpg",
+        "photos": [
+          {
+            "image": "heritage/photos/58573bf3c67073df.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRV80gsapMp0mLIYbClZ5PDhricuhzfFe62fxfB1mhT7QZN8uibibs4qCPg/640?wx_fmt=jpeg&from=appmsg#imgIndex=39",
+            "index": 0
+          },
+          {
+            "image": "heritage/photos/8a0418cc4937777c.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRRdOsppqH7A6IaeKjeMcJOpUGgMwiavPkIddAiacBZAy2bwv3aY0ay4Lw/640?wx_fmt=jpeg&from=appmsg#imgIndex=40",
+            "index": 1
+          },
+          {
+            "image": "heritage/photos/8f69003a41d30be3.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRvGsnUpJicHGVJDK09PnibfdtpXfbAN5IpqwSEPgKz54ycMMx5heAhrpg/640?wx_fmt=jpeg&from=appmsg#imgIndex=41",
+            "index": 2
+          },
+          {
+            "image": "heritage/photos/017f3a3336499cc5.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRsbMV6vOCW1GcVhBSM5OiaOwkt1iahS6nBDR9Oc0WaR4Rp4hEic2Vq2BUA/640?wx_fmt=jpeg&from=appmsg#imgIndex=42",
+            "index": 3
+          },
+          {
+            "image": "heritage/photos/076b10fe0005382c.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRaGocZglf7Ng2fJzichbL1l6l8kjtZrXE4zX8AqFQZZnvNxibgkJ3STicw/640?wx_fmt=jpeg&from=appmsg#imgIndex=43",
+            "index": 4
+          },
+          {
+            "image": "heritage/photos/bd56ff691a982012.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRU278zvFX79Ual6iaXQyWWqeNYEjkld0WEQjEOUn4HNQN9SowaAib5jXA/640?wx_fmt=jpeg&from=appmsg#imgIndex=44",
+            "index": 5
+          },
+          {
+            "image": "heritage/photos/8e3e24bd8da5f05c.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hR77NpX4rOKz04NsIqq3jyHH8JI6yE2uL0MMDUKTUkj2Afkaicy1ibcnTQ/640?wx_fmt=jpeg&from=appmsg#imgIndex=45",
+            "index": 6
+          },
+          {
+            "image": "heritage/photos/368903d2307a25c7.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRyMxsibZFMVt73tXGjhkHZib7K2UOoYN3SLKA3VVrywLLGhsCbE4ALBqw/640?wx_fmt=jpeg&from=appmsg#imgIndex=46",
+            "index": 7
+          },
+          {
+            "image": "heritage/photos/c96b5cb792c14a54.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRJzLsozNViaaiczkv2QLYS3gs1MOeR4cRGgxUGuyFTUgibTSQibmwjCtgiaA/640?wx_fmt=jpeg&from=appmsg#imgIndex=47",
+            "index": 8
+          },
+          {
+            "image": "heritage/photos/2c8574fdd6b6fe01.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRiaqDT42pHzmGsEZl9QlakiapFoArKFiceCALns7u8kv7fWY5PSYMg3cmg/640?wx_fmt=jpeg&from=appmsg#imgIndex=48",
+            "index": 9
+          },
+          {
+            "image": "heritage/photos/ad0ce4a4905c1bea.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRnRicBcbKcQPOMtCw6ufvbsZsN0EMib9n5KX9kbOgkkrz6SC6hW4SfB0g/640?wx_fmt=jpeg&from=appmsg#imgIndex=49",
+            "index": 10
+          },
+          {
+            "image": "heritage/photos/a137b6c431725e08.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRuWQ2ygwoXicPV6YMYLCNa9QKYcVzkEpm9LYuYo5naK9ia1ibNSdDIr9iaw/640?wx_fmt=jpeg&from=appmsg#imgIndex=50",
+            "index": 11
+          },
+          {
+            "image": "heritage/photos/e761bfce7fd9b973.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRBDBW2kfZkXGpeVw8J1tVHssxzGOweGCGbsicaKicCic0bIYfTN8aFTibibA/640?wx_fmt=jpeg&from=appmsg#imgIndex=51",
+            "index": 12
+          },
+          {
+            "image": "heritage/photos/fadd971df66063b1.jpg",
+            "source": "https://mmbiz.qpic.cn/mmbiz_jpg/MpZIibj0bjSym38IftGicAWNwhwavzH9hRsYUjlBeYKR2Vib1fUpYS1icJaftdGyuPbg70E1WxswADYA4LtLdCgicNA/640?wx_fmt=jpeg&from=appmsg#imgIndex=52",
+            "index": 13
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "local-01",
+        "title": "Pirene's Fountain",
+        "artist": "Vallès",
+        "audio": "heritage/audio/01-pirenes-fountain.mp3",
+        "cover": "heritage/covers/01-pirenes-fountain.jpg"
+      },
+      {
+        "id": "local-02",
+        "title": "Sleepless nights - lofi hiphop mix pt.2",
+        "artist": "Mixed Artists",
+        "audio": "heritage/audio/02-sleepless-nights.mp3",
+        "cover": "heritage/covers/02-sleepless-nights.jpg"
+      },
+      {
+        "id": "local-03",
+        "title": "Island",
+        "artist": "Nujabes/Uyama Hiroto/Haruka Nakamura",
+        "audio": "heritage/audio/03-island.mp3",
+        "cover": "heritage/covers/03-island.jpg"
+      },
+      {
+        "id": "local-04",
+        "title": "the updater",
+        "artist": "TSUTCHIE",
+        "audio": "heritage/audio/04-the-updater.mp3",
+        "cover": "heritage/covers/04-the-updater.jpg"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "ez-d1",
+      "title": "视觉设计系统 | 征辰 HMI 设计",
+      "summary": "UI/UX 设计",
+      "description": "新能源汽车的人机交互界面设计。采用玻璃拟态和柔和渐变的“视觉减重”系统。\n\n参考了很多车载HMI的设计，我决定设计一款“视觉减重”的系统：信息更加明确，配色更清新，提升驾驶者的舒适感。我参考了很多风格，比如扁平化。但我认为，在汽车这种强调即时与准确反馈的环境，交互系统视觉上需要一个强反馈感的设计。于是毛玻璃与轻拟物化成为了我的最终选择。\n\n独立完成从中控大屏到仪表盘的整套UI绘制与交互逻辑设计。",
+      "coverId": null,
+      "url": "https://www.figma.com/design/cRFVFLypB290MP6ImMgiPd/%E5%A4%A7%E5%B9%BF%E8%B5%9B-%7C-%E5%8D%B3%E6%97%B6%E8%AE%BE%E8%AE%A1-%E5%BE%81%E8%BE%B0%C2%B7HMI%E6%99%BA%E8%83%BD%E5%BA%A7%E8%88%B1%E8%AE%BE%E8%AE%A1?node-id=55-2&t=7dPgyLMJDD32pFp4-1"
+    },
+    {
+      "id": "ez-d2",
+      "title": "视觉设计系统 | 山海疗养院",
+      "summary": "品牌 & VI",
+      "description": "本人公众号旅游类频道的视觉识别系统。\n\n我自己旅游时，不断地思考：什么才是最能代表旅游的视觉元素？是山川湖海，还是熙攘人群？我发现，路标是人们感知环境地理的重要元素。通过参考不同地区的路标设计，我设计了一套为旅游频道打造的视觉方案。\n\n负责Logo设计、辅助图形开发以及导视系统的应用延展。",
+      "coverId": null,
+      "url": "https://www.figma.com/design/NDxB7Lh3WxAbSuCTJj2DU1/MY-BRAND-%7C-%E5%85%AC%E4%BC%97%E5%8F%B7%E7%89%A9%E6%96%99%E8%AE%BE%E8%AE%A1%EF%BC%9A%E5%B1%B1%E6%B5%B7%E7%96%97%E5%85%BB%E9%99%A2?node-id=0-1&t=WQZ4agZJUDV7xMFW-1"
+    },
+    {
+      "id": "ez-d3",
+      "title": "信息图表 | 月光疗养院",
+      "summary": "信息可视化",
+      "description": "关于青年睡眠不足（“熬夜”）的信息图表。2.5D 插画风格。\n\n起初我想采取扁平化的设计，但信息可视化如果都是扁平化，视觉表现跟数据便会风格重复，从而观众视觉疲劳。于是最后我采取了2.5D + 描边的方案，给作品增加了深度。使用低饱和互补色，红色作为强调色。\n\n数据收集、文案梳理、插画绘制及排版。",
+      "coverId": null,
+      "url": "https://www.figma.com/design/z3UFyuPdEXd6hjG9CN1Ax2/%E5%B9%B3%E9%9D%A2-%7C-%E6%9C%88%E5%85%89%E7%96%97%E5%85%BB%E9%99%A2?node-id=0-1&t=BQlZwjpSjHFDooFz-1"
+    },
+    {
+      "id": "ez-d4",
+      "title": "视觉设计系统 | 圆方之比",
+      "summary": "视觉设计系统",
+      "description": "《圆方之比，天地之合》的完整视觉设计系统，包括视频内元素设计、后续相关PPT。\n\n仿古牛皮纸设计，新中式设计风格。\n\n视觉概念定义、图形系统开发及延展设计。",
+      "coverId": null,
+      "url": "https://www.figma.com/design/M9L3zEuJBRhj41JuXrOEO5/%E8%AE%A1%E8%AE%BE-%7C-%E6%95%B0%E5%AD%97%E7%9F%AD%E7%89%87?node-id=0-1&t=GjOH16Ga485SW7OC-1"
+    },
+    {
+      "id": "ez-d5",
+      "title": "本科毕设 | 基于计量电影学的影片信息图表设计",
+      "summary": "视觉设计系统",
+      "description": "基于计量电影学（Cinemetrics）的信息图表设计项目，主要是对电影进行内容上的数据分析可视化。\n\n模拟荧幕的暗调设计风格以及霓虹高饱和提示色设计。\n\n啥都干啊，这可是我的毕设。",
+      "coverId": null,
+      "url": "https://www.figma.com/design/hslZfU850zu8tJ6P1Y6fbC/%E6%AF%95%E8%AE%BE-%7C-%E8%AE%A1%E9%87%8F%E7%94%B5%E5%BD%B1%E5%AD%A6%E5%8F%AF%E8%A7%86%E5%8C%96?node-id=0-1&t=BT0hFhRYsmFehU60-1"
+    },
+    {
+      "id": "ez-dev1",
+      "title": "微信聊天记录数据分析",
+      "summary": "Python / Streamlit",
+      "description": "对json格式的聊天记录进行完整的分析，包含时段、内容和互动模式。\n\n独立完成后端数据处理逻辑与前端可视化界面开发。",
+      "coverId": null,
+      "url": "https://wechat-msganalysis-krgkfhfdcxwmtwst4jc4bw.streamlit.app/"
+    },
+    {
+      "id": "ez-dev2",
+      "title": "工牌生成器",
+      "summary": "React / Tailwind",
+      "description": "具有设计感的自定义工牌生成应用。\n\nYou`re absolutely RIGHT!",
+      "coverId": null,
+      "url": "https://EtherealZenith.github.io/LUNA-Badge/"
+    },
+    {
+      "id": "ez-dev3",
+      "title": "Md2Design",
+      "summary": "React 19 / Tailwind v4",
+      "description": "将 Markdown 内容快速转换为适合社媒宣发的美观卡片。支持自动分页、浮动图层、自定义字体与样式，以及一键导出 PNG/JPG。\n\n基于 Gemini 3 Pro 与 Trae IDE 开发。",
+      "coverId": null,
+      "url": "https://EtherealZenith.github.io/Md2Design/"
+    },
+    {
+      "id": "ez-dev4",
+      "title": "CineViz",
+      "summary": "React / Tailwind",
+      "description": "基于计量电影学的视频节奏与视觉分析工具。\n\n请理解我的意思，再生成一次，不要修改前面的代码",
+      "coverId": null,
+      "url": "https://EtherealZenith.github.io/CineViz/"
+    },
+    {
+      "id": "ez-sample-1",
+      "title": "示例项目标题",
+      "summary": "示例副标题",
+      "description": "项目描述占位符。",
+      "coverId": null,
+      "url": ""
+    }
+  ],
+  "articles": [],
+  "tracks": [
+    {
+      "id": "ez-local-01",
+      "title": "Pirene's Fountain",
+      "artist": "Vallès",
+      "audioId": "heritage/audio/01-pirenes-fountain.mp3",
+      "coverId": "heritage/covers/01-pirenes-fountain.jpg",
+      "demo": false,
+      "source": "EtherealZenith"
+    },
+    {
+      "id": "ez-local-02",
+      "title": "Sleepless nights - lofi hiphop mix pt.2",
+      "artist": "Mixed Artists",
+      "audioId": "heritage/audio/02-sleepless-nights.mp3",
+      "coverId": "heritage/covers/02-sleepless-nights.jpg",
+      "demo": false,
+      "source": "EtherealZenith"
+    },
+    {
+      "id": "ez-local-03",
+      "title": "Island",
+      "artist": "Nujabes/Uyama Hiroto/Haruka Nakamura",
+      "audioId": "heritage/audio/03-island.mp3",
+      "coverId": "heritage/covers/03-island.jpg",
+      "demo": false,
+      "source": "EtherealZenith"
+    },
+    {
+      "id": "ez-local-04",
+      "title": "the updater",
+      "artist": "TSUTCHIE",
+      "audioId": "heritage/audio/04-the-updater.mp3",
+      "coverId": "heritage/covers/04-the-updater.jpg",
+      "demo": false,
+      "source": "EtherealZenith"
+    }
+  ]
+}
