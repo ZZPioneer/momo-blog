@@ -1,5 +1,12 @@
 import { z } from "zod";
 import { articleDateSchema } from "./articles.js";
+import { heritageSchema, EMPTY_HERITAGE } from "./heritage.js";
+export { EMPTY_HERITAGE } from "./heritage.js";
+export type {
+  Heritage,
+  HeritageWork,
+  HeritageArticle,
+} from "./heritage.js";
 const text = (max: number) => z.string().max(max);
 const id = z.string().min(1, "请补全内容或先上传所需素材。").max(80);
 const mediaId = id.nullable();
@@ -161,6 +168,33 @@ export const contentSchema = z
     friends: z.array(friendSchema).max(100).default([]),
     tracks: z.array(trackSchema).max(100),
     tags: z.array(tagSchema).max(100).default([]),
+    // EtherealZenith 作品档案：整块可选，旧数据自动补空对象。
+    heritage: heritageSchema.default({
+      enabled: false,
+      importedAt: "",
+      sourceProject: "",
+      hero: {
+        intro: { zh: "", en: "" },
+        selectedWorks: { zh: "", en: "" },
+        years: { zh: "", en: "" },
+        pageTitle: { zh: "", en: "" },
+        pageDescription: { zh: "", en: "" },
+        items: [],
+      },
+      contacts: [],
+      navigationLabels: {},
+      articleLabels: {},
+      categoryLabels: {},
+      works: [],
+      articles: [],
+      experiences: [],
+      honors: {
+        zh: { scholarships: [], titles: [], competitions: [] },
+        en: { scholarships: [], titles: [], competitions: [] },
+      },
+      photos: [],
+      tracks: [],
+    }),
   })
   .superRefine((c, ctx) => {
     for (const key of [
@@ -303,6 +337,9 @@ export const setDemoMediaBase = (base: string) => {
 export const mediaUrl = (id: string | null | undefined, thumb = false) => {
   if (!id) return "";
   if (id.startsWith("demo:")) return demoMediaBase + id.slice(5);
+  // 随构建分发的静态素材（如迁移进仓库的 heritage 音频/封面）直接按路径拼接，
+  // 避免在静态站上走不存在的 /api/media 接口。
+  if (id.startsWith("heritage/")) return demoMediaBase + id;
   return `/api/media/${encodeURIComponent(id)}${thumb ? "?size=thumb" : ""}`;
 };
 export function referencedMedia(

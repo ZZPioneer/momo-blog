@@ -22,6 +22,10 @@ import { MusicCard } from "./components/Music";
 import { ClassicHome } from "./components/ClassicHome";
 import { AboutPage } from "./components/AboutPage";
 import { LabPage } from "./components/LabPage";
+// 档案页：EtherealZenith 原站视觉章节（含作用域化 Tailwind 样式），按需加载。
+const ZenithChapter = lazy(() =>
+  import("./zenith").then((module) => ({ default: module.default })),
+);
 import { FloatingMusic } from "./components/FloatingMusic";
 import { ModeToggle, type HomeMode } from "./components/ModeToggle";
 import { AdminBar, LoginDialog } from "./components/Auth";
@@ -123,6 +127,12 @@ export default function App() {
     document.body.classList.toggle("lab-mode", active);
     return () => document.body.classList.remove("lab-mode");
   }, [route.page]);
+  // 档案页自带音乐播放器与全屏作品弹层，收起全局悬浮播放器避免重叠。
+  useEffect(() => {
+    const active = route.page === "archive";
+    document.body.classList.toggle("archive-mode", active);
+    return () => document.body.classList.remove("archive-mode");
+  }, [route.page]);
   const switchHomeMode = (next: HomeMode) => {
     if (next === homeMode) return;
     setHomeMode(next);
@@ -179,6 +189,15 @@ export default function App() {
         )}
       </div>
     );
+  // 档案页完全交给 EtherealZenith 原站呈现：原站有自带的顶部导航、明暗切换、
+  // 作品弹层与音乐播放器，且依赖 window 滚动，因此全屏接管而不套 momoblog 的 shell。
+  if (route.page === "archive") {
+    return (
+      <Suspense fallback={<div className="loading-page"><Cat /><h1>正在打开作品档案…</h1></div>}>
+        <ZenithChapter />
+      </Suspense>
+    );
+  }
   return (
     <>
       <a className="skip-link" href="#main">

@@ -348,6 +348,7 @@ export function createApp(db: DatabaseSync, o: AppOptions) {
         "/photos",
         "/collections",
         "/friends",
+        "/archive",
         "/about",
         "/lab",
       ],

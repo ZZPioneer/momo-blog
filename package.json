@@ -11,6 +11,8 @@
     "typecheck": "tsc --noEmit",
     "build": "npm run typecheck && vite build && tsc -p tsconfig.server.json",
     "build:pages": "npm run typecheck && node scripts/build-pages-demo.mjs",
+    "build:zenith-css": "node scripts/build-zenith-css.mjs",
+    "export:archive-seed": "node scripts/export-archive-seed.mjs",
     "start": "node --env-file-if-exists=.env dist/server/index.js",
     "test": "tsx --test tests/*.test.ts",
     "format": "prettier --write client server shared tests vite.config.ts",

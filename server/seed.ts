@@ -6,6 +6,7 @@ import {
   contentSchema,
   DEFAULT_ABOUT_BODY,
   DEFAULT_LOCATION,
+  EMPTY_HERITAGE,
   type HomeContent,
 } from "../shared/model.js";
 export async function seed(
@@ -41,6 +42,7 @@ export async function seed(
     : null;
   const c: HomeContent = {
     theme: "fresh",
+    heritage: { ...EMPTY_HERITAGE },
     location: { ...DEFAULT_LOCATION },
     profile: {
       name: "Momo",
@@ -172,6 +174,30 @@ export async function seed(
     ],
     tags: [],
   };
+
+  // 可选的档案种子：把 EtherealZenith 迁移结果（作品档案 + 并入主内容的条目）
+  // 一并写进初始内容，这样 CI 等没有本地数据库的环境也能构建出完整站点。
+  const archiveSeedPath = join(process.cwd(), "server", "seeds", "archive.json");
+  if (existsSync(archiveSeedPath)) {
+    try {
+      const archive = JSON.parse(readFileSync(archiveSeedPath, "utf8")) as {
+        heritage?: HomeContent["heritage"];
+        projects?: HomeContent["projects"];
+        articles?: HomeContent["articles"];
+        tracks?: HomeContent["tracks"];
+      };
+      if (archive.heritage?.enabled) c.heritage = archive.heritage;
+      for (const item of archive.projects ?? [])
+        if (!c.projects.some((x) => x.id === item.id)) c.projects.push(item);
+      for (const item of archive.articles ?? [])
+        if (!c.articles.some((x) => x.id === item.id)) c.articles.push(item);
+      for (const item of archive.tracks ?? [])
+        if (!c.tracks.some((x) => x.id === item.id)) c.tracks.push(item);
+    } catch (error) {
+      console.warn("档案种子读取失败，已跳过：", (error as Error).message);
+    }
+  }
+
   contentSchema.parse(c);
   db.prepare("INSERT INTO site_content(id,revision,data) VALUES(1,1,?)").run(
     JSON.stringify(c),

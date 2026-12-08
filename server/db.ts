@@ -4,9 +4,31 @@ import { dirname } from "node:path";
 import {
   DEFAULT_ABOUT_BODY,
   DEFAULT_LOCATION,
+  EMPTY_HERITAGE,
   type HomeContent,
   type HomeResponse,
 } from "../shared/model.js";
+
+// 兼容早期数据：heritage 是后加的可选章节，缺字段时补空结构，
+// 已存在但局部缺字段的也用空值兜底，避免档案页读取时报错。
+function normalizeHeritage(content: HomeContent) {
+  const source = (content as Partial<HomeContent>).heritage;
+  content.heritage = source ? { ...EMPTY_HERITAGE, ...source } : { ...EMPTY_HERITAGE };
+  const h = content.heritage;
+  h.hero = { ...EMPTY_HERITAGE.hero, ...h.hero };
+  h.honors = {
+    zh: { ...EMPTY_HERITAGE.honors.zh, ...h.honors?.zh },
+    en: { ...EMPTY_HERITAGE.honors.en, ...h.honors?.en },
+  };
+  for (const key of [
+    "contacts", "works", "articles", "experiences", "photos", "tracks",
+  ] as const) {
+    if (!Array.isArray(h[key])) (h as any)[key] = [];
+  }
+  for (const key of ["navigationLabels", "articleLabels", "categoryLabels"] as const) {
+    if (!h[key] || typeof h[key] !== "object") (h as any)[key] = {};
+  }
+}
 export function openDatabase(path: string) {
   if (path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
   const db = new DatabaseSync(path, { timeout: 5000 });
@@ -40,5 +62,6 @@ export function readHome(db: DatabaseSync): HomeResponse {
   content.social.bilibili ??= "";
   content.friends ??= [];
   content.location ??= { ...DEFAULT_LOCATION };
+  normalizeHeritage(content);
   return { revision: Number(row.revision), content };
 }

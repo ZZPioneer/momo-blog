@@ -8,6 +8,7 @@ import { execFile, spawn } from "node:child_process";
 import { promisify } from "node:util";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
+import { DatabaseSync } from "node:sqlite";
 
 const run = promisify(execFile);
 const root = resolve(".");
@@ -61,13 +62,17 @@ async function waitForServer(timeout = 30_000) {
   throw new Error("临时演示服务未能在限定时间内启动");
 }
 
+// 静态素材（heritage/... 或已改写的 demo:...）不需要从服务端下载。
+const isStaticMedia = (id) => id.startsWith("demo:") || id.includes("/");
+
 function collectMediaIds(value, ids = new Set()) {
   if (Array.isArray(value)) {
     for (const item of value) collectMediaIds(item, ids);
   } else if (value && typeof value === "object") {
     for (const [key, item] of Object.entries(value)) {
-      if (MEDIA_KEYS.has(key) && typeof item === "string") ids.add(item);
-      else collectMediaIds(item, ids);
+      if (MEDIA_KEYS.has(key) && typeof item === "string") {
+        if (!isStaticMedia(item)) ids.add(item);
+      } else collectMediaIds(item, ids);
     }
   }
   return ids;
@@ -91,6 +96,40 @@ async function snapshot() {
   await rm(demoDir, { recursive: true, force: true });
   await rm(tempData, { recursive: true, force: true });
   await mkdir(join(demoDir, "media"), { recursive: true });
+
+  // 复制当前站点的真实数据（含 EtherealZenith 档案章节），让演示站内容一致。
+  // 不含 .auth-secret / setup-token，演示站固定为未登录状态。
+  const liveDb = join(root, "data", "site.db");
+  const liveUploads = join(root, "data", "uploads");
+  try {
+    // DEMO_IGNORE_LIVE=1 用于模拟 CI（无本地数据库），验证种子内容是否完整。
+    if (process.env.DEMO_IGNORE_LIVE === "1") throw new Error("已按 DEMO_IGNORE_LIVE 跳过本地数据");
+    await cp(liveDb, join(tempData, "site.db"));
+    await cp(liveUploads, join(tempData, "uploads"), { recursive: true });
+    // 站点的 site.db 可能还有 WAL 未落盘内容，直接读出 site_content 再写入临时库，
+    // 保证演示快照拿到的是迁移后的最新数据（含作品档案）。
+    const live = new DatabaseSync(liveDb);
+    const temp = new DatabaseSync(join(tempData, "site.db"));
+    const row = live.prepare("SELECT revision,data FROM site_content WHERE id=1").get();
+    if (row) {
+      temp.prepare("INSERT OR REPLACE INTO site_content(id,revision,data) VALUES(1,?,?)")
+        .run(row.revision, row.data);
+    }
+    // 同步媒体表：档案曲目等通过 mediaId 引用，演示站需能解析到静态素材。
+    temp.prepare("DELETE FROM media").run();
+    const mediaRows = live.prepare("SELECT * FROM media").all();
+    const insertMedia = temp.prepare(
+      "INSERT INTO media(id,kind,filename,thumb,mime,width,height,duration,created_at) VALUES(?,?,?,?,?,?,?,?,?)",
+    );
+    for (const m of mediaRows) {
+      insertMedia.run(m.id, m.kind, m.filename, m.thumb, m.mime, m.width, m.height, m.duration, m.created_at);
+    }
+    live.close();
+    temp.close();
+    console.log("已复用当前站点数据与素材（含作品档案）");
+  } catch (e) {
+    console.log("当前站点数据不可用，使用种子数据：", e.message);
+  }
 
   await run(
     process.execPath,

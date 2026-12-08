@@ -5,9 +5,9 @@ coverage/
 *.tsbuildinfo
 
 # Local content, uploads, accounts, sessions, secrets and database backups
-data/
-uploads/
-backups/
+/data/
+/uploads/
+/backups/
 *.db
 *.db-*
 *.sqlite
@@ -33,6 +33,9 @@ test-results/
 # Generated demo snapshot and temp data for the GitHub Pages build
 client/public/demo/
 pages-demo-data/
+
+# Local workspace/tooling data
+.workbuddy/
 
 # Only the approved demo avatar belongs in the repository
 assets/profile/*
